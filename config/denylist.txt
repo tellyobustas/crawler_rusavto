@@ -1,0 +1,5 @@
+# Optional glob-style denylist.
+# Leave empty when sitemap.xml is already cleaned.
+# Examples:
+# */?page=*
+# /login/*

@@ -1,0 +1,4 @@
+# Optional glob-style allowlist.
+# Leave empty to allow every URL discovered in sitemap.xml.
+# Example:
+# /catalog/*
